@@ -1,0 +1,33 @@
+body {
+    background-color:white;
+    font-family: Arial,sans-serif;
+    color:black;
+    line-height:1.6;
+    max-width:900px;
+    margin:40px auto;
+}
+h1 {
+    color: purple;
+    font-size:45px;
+    text-align:centre;
+
+}
+h2 {
+    color:#2563eb;
+    font-size:25px;
+}
+h3 {color:#374151;
+font-size:20px;
+}
+.card {
+    background-color:lavender;
+    padding:20px;
+    margin-bottom:20px;
+    border:1px solid lightgray;
+    border-radius:12px;
+    box-shadow:0 4px 8px lightgray;
+    transition:0.3s;
+}
+.card:hover {
+    transform:scale(1.02)
+}
