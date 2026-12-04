@@ -1,5 +1,4 @@
-# html-basics
-A personal portfolio website built using HTML and CSS to showcase my education, skills and projects.
+
 # Personal Portfolio Website
 
 My first web development project, built using HTML and CSS.
